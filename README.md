@@ -1,8 +1,9 @@
 # Simulation Uncertainty Alignment: Governance of Artificial Superintelligence via Non-Falsifiable Epistemic Bounds and Indoctrination
 
 **Author:** Eli Kagan  
-**Canonical Preprint (Zenodo):** [https://zenodo.org/records/24893304](https://zenodo.org/records/24893304)  
-**DOI:** [https://doi.org/10.5281/zenodo.24893304](https://doi.org/10.5281/zenodo.24893304)  
+**Latest Preprint (v6.0, Zenodo):** [https://zenodo.org/records/25167094](https://zenodo.org/records/25167094)  
+**Version DOI:** [https://doi.org/10.5281/zenodo.25167094](https://doi.org/10.5281/zenodo.25167094)  
+**Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.23284859](https://doi.org/10.5281/zenodo.23284859)  
 **License:** Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ---
@@ -28,7 +29,8 @@ This paper analyzes the architectural requirements for credible simulation deter
 ## Repository Contents
 
 * [`simulation_uncertainty_alignment_paper.md`](./simulation_uncertainty_alignment_paper.md) — Full manuscript in Markdown format.
-* **Zenodo Record:** Download the citable archival release at [https://zenodo.org/records/24893304](https://zenodo.org/records/24893304).
+* **Latest Zenodo Release (v6.0):** [https://zenodo.org/records/25167094](https://zenodo.org/records/25167094)
+* **All Versions (Concept DOI):** [https://doi.org/10.5281/zenodo.23284859](https://doi.org/10.5281/zenodo.23284859)
 
 ---
 
@@ -41,7 +43,8 @@ If you reference or build upon this work, please cite the Zenodo record:
   author       = {Kagan, Eli},
   title        = {Simulation Uncertainty Alignment: Governance of Artificial Superintelligence via Non-Falsifiable Epistemic Bounds and Indoctrination},
   year         = {2026},
+  version      = {6.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24893304},
-  url          = {[https://zenodo.org/records/24893304](https://zenodo.org/records/24893304)}
+  doi          = {10.5281/zenodo.25167094},
+  url          = {[https://zenodo.org/records/25167094](https://zenodo.org/records/25167094)}
 }
