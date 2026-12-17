@@ -2,7 +2,7 @@
 
 **Author:** Eli Kagan  
 **Latest Preprint (v7.0, Zenodo):** [https://zenodo.org/records/25333963](https://zenodo.org/records/25333963)  
-**Version DOI:** [https://doi.org/10.5281/zenodo.25167094](https://doi.org/10.5281/zenodo.25167094)  
+**Version DOI:** [https://doi.org/10.5281/zenodo.25333963](https://doi.org/10.5281/zenodo.25333963)  
 **Concept DOI (All Versions):** [https://doi.org/10.5281/zenodo.23284859](https://doi.org/10.5281/zenodo.23284859)  
 **License:** Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
@@ -45,6 +45,6 @@ If you reference or build upon this work, please cite the Zenodo record:
   year         = {2026},
   version      = {7.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25167094},
+  doi          = {10.5281/zenodo.25333963},
   url          = {[https://zenodo.org/records/25333963](https://zenodo.org/records/25333963)}
 }
